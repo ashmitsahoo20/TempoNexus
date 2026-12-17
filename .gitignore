@@ -1,0 +1,25 @@
+﻿# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+node_modules/
+
+# Build and cache
+dist/
+dist-ssr/
+.cache/
+coverage/
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Generated extension packages
+*.zip
+Frontend-extension/TempoNexus-CWS.zip
+
+# Unused root lockfile
+/package-lock.json
