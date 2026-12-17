@@ -120,7 +120,7 @@ npm run dev
 
 ## Deployment checklist
 
-The repository contains the Chrome extension and Express backend. Deploy `backend/` to Render with `npm ci` and `npm start`, configure MongoDB Atlas, JWT secrets, Resend, `CLIENT_URL`, and `EXTENSION_IDS` from `backend/.env.example`, then build `Frontend-extension/` with `VITE_BACKEND_URL` set to the Render API origin. The build updates `dist/manifest.json` host permissions.
+The repository contains the Chrome extension and Express backend. Deploy `backend/` to Render with `npm ci` and `npm start`, configure MongoDB Atlas, JWT secrets, Resend, `CLIENT_URL`, and `EXTENSION_IDS` from `backend/.env.example`, then build `Frontend-extension/` with `VITE_BACKEND_URL` set to the Render API origin. The Atlas URI should authenticate with `authSource=admin` while storing application data in `temponexus`; the backend also enforces both settings. The build updates `dist/manifest.json` host permissions.
 
 TempoNexus uses a calming, high-contrast nature-inspired design system with dedicated light and dark mode semantic tokens:
 
